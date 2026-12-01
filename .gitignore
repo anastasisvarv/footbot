@@ -50,3 +50,4 @@ footbot.pids
 # Evaluation output
 evaluation_results*.csv
 results/
+CLAUDE.md
